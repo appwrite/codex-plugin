@@ -1,7 +1,7 @@
 # Appwrite Codex Plugin
 
 ![License](https://img.shields.io/badge/license-BSD--3--Clause-blue.svg?style=flat-square)
-![Version](https://img.shields.io/badge/version-0.4.0-blue.svg?style=flat-square)
+![Version](https://img.shields.io/badge/version-0.4.1-blue.svg?style=flat-square)
 [![X Account](https://img.shields.io/badge/follow-%40appwrite-000000?logo=x&style=flat-square)](https://x.com/appwrite)
 [![Discord](https://img.shields.io/discord/564160730845151244?label=discord&style=flat-square)](https://appwrite.io/discord)
 
@@ -76,7 +76,7 @@ The plugin ships these skills under `plugins/appwrite/skills/`:
 
 The language skills give Codex language-specific Appwrite context for authentication, database queries, storage, realtime, functions, and server-side administration. The `appwrite-deploy-site` and `appwrite-deploy-function` skills walk through deploying Appwrite Sites and Functions with the Appwrite CLI.
 
-The `appwrite-review-*` skills work with Appwrite Review on GitHub pull requests: `review-status` reads the current tier and open findings without starting a review, `review-loop` fixes the pull request until Appwrite Review grades it **Tier S**, `review-learn` saves a lasting review rule by replying on a finding, `review-setup` writes `.hansi.json`, and `review-threads` keeps Codex from resolving Appwrite Review's threads. They need Appwrite Review set up on the repository (Console → your project → Review) and a way to talk to GitHub; the examples use the GitHub CLI. Each review counts toward the project's review usage.
+The `appwrite-review-*` skills work with Appwrite Review on GitHub pull requests: `review-status` reads the current tier and open findings without starting a review, `review-loop` fixes the pull request until Appwrite Review grades it **Tier S**, `review-learn` saves a lasting review rule by replying on a finding, `review-setup` writes `appwrite.review.json`, and `review-threads` keeps Codex from resolving Appwrite Review's threads. They need Appwrite Review set up on the repository (Console → your project → Review) and a way to talk to GitHub; the examples use the GitHub CLI. Each review counts toward the project's review usage.
 
 Codex loads a skill when a task matches its `description`. To invoke one explicitly, type `$` or run `/skills` and pick it.
 
